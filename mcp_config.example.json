@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sfx-library": {
+      "command": "python",
+      "args": [
+        "d:/project/appoint/saas video/SFX/server.py"
+      ]
+    }
+  }
+}
